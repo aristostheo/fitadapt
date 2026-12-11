@@ -29,6 +29,38 @@ existing readiness policy. Opposite-direction proposals require a stateless, new
 cycle. Proposals are never automatically applied. All benchmark claims are
 **in-model synthetic evaluation**, not real-world or clinical validation.
 
+## Interface showcase
+
+All screenshots use fictional sample data.
+
+![FitAdapt overview dashboard](overview.png)
+
+<details>
+<summary>Profile, nutrition and historical observations</summary>
+
+![Profile configuration](profile.png)
+![Nutrition preferences](nutrition.png)
+![Historical observations](history.png)
+
+</details>
+
+<details>
+<summary>Calculated plan, recommendation decisions and personalization</summary>
+
+![Calculated plan](plan.png)
+![Recommendation decisions](plan-2.png)
+![Personalization evidence](plan-3.png)
+
+</details>
+
+<details>
+<summary>Progress, outcome assessment and trend charts</summary>
+
+![Outcome assessment](progress.png)
+![Historical trends](progress-2.png)
+
+</details>
+
 ## What It Does
 
 FitAdapt can:
