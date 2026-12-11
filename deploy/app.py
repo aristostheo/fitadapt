@@ -43,9 +43,9 @@ class DemoLimits:
                 return
             chunk = message.get("body", b"")
             if len(body) + len(chunk) > MAX_BODY:
-                await JSONResponse(
-                    {"detail": "Demo request exceeds 256 KiB."}, status_code=413
-                )(scope, receive, send)
+                await JSONResponse({"detail": "Demo request exceeds 256 KiB."}, status_code=413)(
+                    scope, receive, send
+                )
                 return
             body.extend(chunk)
             if not message.get("more_body", False):
