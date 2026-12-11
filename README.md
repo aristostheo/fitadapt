@@ -2,6 +2,10 @@
 
 ## Try FitAdapt
 
+**[Launch the live interactive demo](https://fitadapt-5m5q.onrender.com)** · [API documentation](https://fitadapt-5m5q.onrender.com/docs)
+
+The free hosting service may take a minute to wake up after inactivity.
+
 Explore the existing five-stage React interface with fictional sample history and the real Python intelligence engine. No account or API key is required. Use fictional data only in public demonstrations; this is research-oriented decision support, not clinical advice.
 
 **One-command container build and launch** (Docker required):
@@ -11,7 +15,7 @@ docker build -t fitadapt-demo .
 docker run --rm -p 8000:8000 fitadapt-demo
 ```
 
-Open http://localhost:8000 for the interface or http://localhost:8000/docs for the API. Public hosting is pending verification.
+Open http://localhost:8000 for the interface or http://localhost:8000/docs for the API.
 
 [![CI](https://github.com/aristostheo/fitadapt/actions/workflows/ci.yml/badge.svg)](https://github.com/aristostheo/fitadapt/actions/workflows/ci.yml)
 
