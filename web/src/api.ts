@@ -11,7 +11,7 @@ export class ApiError extends Error {
   ) { super(message); this.kind = kind; this.code = code }
 }
 
-const baseUrl = import.meta.env.VITE_FITADAPT_API_URL || 'http://127.0.0.1:8000'
+const baseUrl = (import.meta.env.VITE_FITADAPT_API_URL || 'http://127.0.0.1:8000').replace(/\/$/, '')
 
 function isErrorPayload(value: unknown): value is { error: { code?: string; message?: string } } {
   return typeof value === 'object' && value !== null && 'error' in value
