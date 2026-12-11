@@ -1,0 +1,19 @@
+name: Portfolio production build
+on:
+  push:
+    branches: [portfolio-readiness, main]
+  pull_request:
+    branches: [main]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t fitadapt-demo .
+      - run: |
+          docker run -d --name fitadapt-demo -p 8000:8000 fitadapt-demo
+          curl --retry 20 --retry-connrefused --retry-delay 2 --fail http://localhost:8000/health
+          curl --fail http://localhost:8000/
+          curl --fail -H 'Content-Type: application/json' --data @examples/baseline_request.json http://localhost:8000/v1/baseline
+      - if: always()
+        run: docker logs fitadapt-demo || true
