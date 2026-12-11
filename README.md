@@ -1,5 +1,18 @@
 # FitAdapt
 
+## Try FitAdapt
+
+Explore the existing five-stage React interface with fictional sample history and the real Python intelligence engine. No account or API key is required. Use fictional data only in public demonstrations; this is research-oriented decision support, not clinical advice.
+
+**One-command container build and launch** (Docker required):
+
+```bash
+docker build -t fitadapt-demo .
+docker run --rm -p 8000:8000 fitadapt-demo
+```
+
+Open http://localhost:8000 for the interface or http://localhost:8000/docs for the API. Public hosting is pending verification.
+
 [![CI](https://github.com/aristostheo/fitadapt/actions/workflows/ci.yml/badge.svg)](https://github.com/aristostheo/fitadapt/actions/workflows/ci.yml)
 
 FitAdapt is a deterministic, explainable diet-planning and intelligence engine for a consuming fitness app. It calculates baseline energy needs, estimates adaptive TDEE from longitudinal observations, composes calorie and macro plans, assesses adherence and outcomes, and returns conservative proposals with safety and activation gates through a stateless API.
