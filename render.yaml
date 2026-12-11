@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: fitadapt-demo
+    runtime: docker
+    plan: free
+    branch: portfolio-readiness
+    healthCheckPath: /health
+    autoDeployTrigger: commit

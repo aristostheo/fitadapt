@@ -1,5 +1,22 @@
 # FitAdapt
 
+## Try FitAdapt
+
+**[Launch the live interactive demo](https://fitadapt-5m5q.onrender.com)** · [API documentation](https://fitadapt-5m5q.onrender.com/docs)
+
+The free hosting service may take a minute to wake up after inactivity.
+
+Explore the existing five-stage React interface with fictional sample history and the real Python intelligence engine. No account or API key is required. Use fictional data only in public demonstrations; this is research-oriented decision support, not clinical advice.
+
+**One-command container build and launch** (Docker required):
+
+```bash
+docker build -t fitadapt-demo .
+docker run --rm -p 8000:8000 fitadapt-demo
+```
+
+Open http://localhost:8000 for the interface or http://localhost:8000/docs for the API.
+
 [![CI](https://github.com/aristostheo/fitadapt/actions/workflows/ci.yml/badge.svg)](https://github.com/aristostheo/fitadapt/actions/workflows/ci.yml)
 
 FitAdapt is a deterministic, explainable diet-planning and intelligence engine for a consuming fitness app. It calculates baseline energy needs, estimates adaptive TDEE from longitudinal observations, composes calorie and macro plans, assesses adherence and outcomes, and returns conservative proposals with safety and activation gates through a stateless API.
@@ -11,6 +28,38 @@ a stricter CP29 evidence gate and remain review-required before activation; incr
 existing readiness policy. Opposite-direction proposals require a stateless, new-evidence confirmation
 cycle. Proposals are never automatically applied. All benchmark claims are
 **in-model synthetic evaluation**, not real-world or clinical validation.
+
+## Interface showcase
+
+All screenshots use fictional sample data.
+
+![FitAdapt overview dashboard](overview.png)
+
+<details>
+<summary>Profile, nutrition and historical observations</summary>
+
+![Profile configuration](profile.png)
+![Nutrition preferences](nutrition.png)
+![Historical observations](history.png)
+
+</details>
+
+<details>
+<summary>Calculated plan, recommendation decisions and personalization</summary>
+
+![Calculated plan](plan.png)
+![Recommendation decisions](plan-2.png)
+![Personalization evidence](plan-3.png)
+
+</details>
+
+<details>
+<summary>Progress, outcome assessment and trend charts</summary>
+
+![Outcome assessment](progress.png)
+![Historical trends](progress-2.png)
+
+</details>
 
 ## What It Does
 
