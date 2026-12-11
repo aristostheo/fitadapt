@@ -1,4 +1,5 @@
 """Portfolio deployment: real API and same-origin static frontend."""
+
 from collections import deque
 from pathlib import Path
 from time import monotonic
